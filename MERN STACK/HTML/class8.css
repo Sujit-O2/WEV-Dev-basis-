@@ -1,0 +1,94 @@
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: black;
+    position: relative;
+    
+
+}
+.cer{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(180, 16, 16);
+    position: absolute;
+   border-radius: 50%;
+
+}
+.tl{
+   
+    top: 10px;
+    left: 10px;
+  
+}
+.tr{
+   
+    top: 10px;
+    right: 10px;
+
+}
+.bl{
+ 
+    bottom: 10px;
+    left: 10px;
+
+}
+.br{
+
+    bottom: 10px;
+    right: 10px;
+}
+.cen{
+    top: 75px;
+    left: 75px;
+}
+.card{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    margin-bottom: 10px;
+    position: absolute;
+}
+.a1{
+    background-color: pink;
+    left: 50px;
+
+}
+.a2{
+    background-color: burlywood;
+    left: 100px;
+    z-index: 1;
+}
+.a3{
+    background-color: chocolate;
+    left: 150px;
+}
+.a4{
+    background-color: rgb(156, 50, 11);
+    left: 0px;
+    z-index: 0;
+}
+/* z-index ---higher the value it will be at the top */
+.contener{
+    margin-left: 50px;
+    margin-top: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.cardd{
+    height: 100px;
+    width: 200px;
+    padding: 20px;
+    overflow: hidden;
+    
+}
+IMG{
+    width: 100%;
+    border-radius: 20px;
+    transition: 0.100s all;
+    
+
+}
+img:hover{
+    border: red 2px solid;
+}

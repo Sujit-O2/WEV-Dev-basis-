@@ -1,0 +1,61 @@
+.box{
+    height: 500px;
+    width: 500px;
+    position: relative;
+    background-color: blue;
+}
+.box2{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    background-color: rgb(0, 255, 64);
+    right: 1px;
+    border-radius: 50%;
+    padding: 10px;
+}
+.box3{
+    background-color: pink;
+    
+    position: fixed;
+    top: 0;
+z-index: 3;
+
+}
+.box4{
+    background-color: yellow;
+    position: sticky;
+    top: 20px;
+
+    
+}
+.suji{
+    width: 500px;
+    overflow: hidden;
+}
+.suji{
+    position: relative;
+    width: 300px;
+    overflow: hidden;color: red;
+    background-attachment: fixed;
+
+
+}
+.ssu{
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    padding: 10px;
+    display: inline-table;
+    border-radius: 10px;
+}
+img{
+    width: 100%;
+    opacity: 0.5;
+    border-radius: 20px;
+    transition: 3s;
+   
+}
+img:hover{
+    opacity: 100;
+   
+}

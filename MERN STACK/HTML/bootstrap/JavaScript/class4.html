@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="out1"></div>
+    <script>
+        const add=(a,b)=>{
+            return a+b;
+
+        }
+        console.log(add(100,200))
+    </script>
+    array
+    <script>
+        const array=['sujit','jagan','jagan1','rudra']
+        console.log(typeof array)
+        console.log(array)
+
+        console.log(array[2])
+        array.push("suji")
+
+        console.log(array)
+        array.pop();
+        console.log(array)
+
+        // add in first
+
+        array.unshift("suuu")
+        console.log(array)
+
+        // remove at first 
+        array.shift();
+        console.log(array)
+        array.forEach(suu =>{
+            console.log(suu);
+        })
+    </script>
+    <div class="">DOM</div>
+    <button id="bg"> Change Bg</button>
+    <Script>
+        document.querySelector("#bg").addEventListener("click",()=>{
+            if(document.body.style.backgroundColor=="lightgreen")
+            document.body.style.backgroundColor="white";
+        else
+        document.body.style.backgroundColor="lightgreen";
+        })
+    </Script>
+    <script>
+        let a=[1,2,3,4,5,6]
+        let dbl=a.map((num)=>num*2
+    )
+        console.log(dbl)
+        let stu1=[
+            {name:'su1',age:30},
+             {name:'su2',age:20}, 
+             {name:'su3',age:28}
+        ]
+        let su2=stu1.map((user)=>user.name);
+        console.log(su2)
+        let su=stu1.find((use)=>use.age<30)
+        console.log(su);
+
+        let eveE=a.filter((num)=>num%2==0)
+        console.log(eveE)
+
+    </script>
+    callback callback hell.
+    <script>
+        function saygb(){
+            console.log("Bye")
+        }
+        function greed(name ,sayg){
+            sayg()
+            console.log(name)
+        }
+    greed('sujit',saygb)
+    </script>
+        <!-- <script>
+            function fetc(data){
+                setTimeout(()=>{
+                    console.log("sujit swain")
+                    data();
+
+                },4000)
+            }
+            fetc(data);
+            function data(){
+            console.log("data fatched")}
+        </script>
+        callback hell
+        <script>
+            function st1(step2){
+                setTimeout(()=>{
+                    console.log('sujit')
+                    step2()
+                },2000)
+            }
+            function st2(step3){
+                setTimeout(()=>{
+                    console.log('jagan')
+                    step3()
+                },2000)
+            }
+            function st3(){
+                setTimeout(()=>{
+                    console.log('rudra')
+                },2000)
+            }
+            st1(
+                ()=>st2(
+                    ()=>{
+                        st3()
+                    }
+                )
+            )
+
+        </script> -->
+        <script>
+            function stp1(){
+                return new Promise(
+                   resolve =>{
+                    setTimeout(()=>{
+                    console.log('ja')
+                   resolve();
+                },2000)
+                    
+                   }
+                )
+            }
+            function stp2(){
+                return new Promise(
+                   resolve =>{
+                    setTimeout(()=>{
+                    console.log('ha')
+                   resolve();
+                },2000)
+                    
+                   }
+                )
+            }
+            function stp3(){
+                return new Promise(
+                   resolve =>{
+                    setTimeout(()=>{
+                    console.log('ba')
+                   resolve();
+                },2000)
+                    
+                   }
+                )
+            }
+
+            stp1().then(
+                ()=>
+                stp2()
+            ).then(
+                ()=>
+                stp3()
+                
+            ).catch(()=> console.log("error"))
+            
+        </script>
+        <h1>fetch</h1>
+        <script>
+            async function getpost() {
+                try{
+                    let responce=await fetch("https://jsonplaceholder.typicode.com/posts");
+                    let data=await responce.json();
+                    console.log(data)
+                }
+                catch{
+                    console.log("error");
+                }
+                
+            }
+            getpost()
+            
+        </script>
+</body>
+</html>

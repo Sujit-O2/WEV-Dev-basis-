@@ -1,0 +1,7 @@
+ .btn{
+  background-color:  rgb(133, 43, 43);
+  width: 100px;
+  height: auto;
+  padding: 20px;
+  cursor: pointer;
+ }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript Object</h1>
+    <div id="objout"></div>
+    <script>
+        const newobj={
+            name:"sujit swain",
+            age:20,
+            branch:"cse",
+            phno:9348720753
+
+        }
+document.querySelector("#objout").innerHTML=newobj.name
+delete newobj.name
+console.log(newobj)
+
+newobj.name="jagan"
+console.log(newobj)
+mark=10;
+if(mark>20){
+    console.log("a+")
+
+}
+else if(mark>10){
+    console.log("b+")
+}
+else if(mark>5){
+    console.log("c+")
+}
+else{
+    console.log("fail")
+}
+let a=(mark>10)?"pass":"fail";
+console.log(a)
+let gread =mark>20? "a+"
+            :mark>10? "b+"
+            :mark>5? "c+": "fail"
+            console.log(gread)
+
+    </script>
+    <h1>switch case</h1>
+    <script>
+        let b=10;
+        switch(b){
+            case 1 :console.log("hello")
+            break;
+            case 2:console.log("hoo")
+            break;
+            case 3 :console.log("bye")
+            break;
+            case 4:console.log("die")
+            break;
+            case 5 :console.log("hii")
+            break;
+            case 10:console.log("looo")
+            break;
+            default: console.log("diiidi")
+        }
+
+
+
+        for(let a=1;a<10;a++){
+            console.log(a);
+        }
+        a=1
+while(a<10){
+    console.log(a)
+    a++;
+}
+
+    </script>
+</body>
+</html>

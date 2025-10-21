@@ -1,0 +1,35 @@
+.box1{
+    background-color: rgb(14, 94, 165);
+    width: 400px;
+    /* margin-left: 2%;
+    margin-top: 20px; */
+    border: black solid 2px;
+    text-align: center;
+          /* top right buttom left */
+    /* margin: 50px 20px 30px 40px; */
+    /* padding: 20px; */
+    margin: 20px 35px;
+    /* padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 10px;
+    padding-bottom: 30px; */
+    /* padding: 20px 10px 20px 10px; */
+    padding: 100px 200px;
+}
+.box1:hover{
+    background-color: red;
+    color: blue;
+}
+.jagan{
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family:'Courier New', Courier, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 10px;
+}
+.p1{
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 30px;
+    font-style: italic;
+    font-family: monospace;
+}

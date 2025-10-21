@@ -1,0 +1,143 @@
+.box1{
+    background-color: azure;
+    width: 300px;
+    height: 300px;
+
+}
+.box2{
+    background:linear-gradient(30deg,red,green,white,rgb(207, 87, 107));
+    width: 300px;
+    height: 300px;
+    
+}
+.box3{
+    background-color: azure;
+    width: 300px;
+    height: 300px;
+
+}
+.box3{
+    background: radial-gradient(rgb(22, 22, 22)20%,rgb(0, 0, 0)75%,rgb(19, 255, 216));
+}
+.bpx4{
+    border-radius: 50%;
+    background: conic-gradient(red 78%,green 21%,blue);
+    width: 300px;
+    height: 300px;
+
+}
+h1:before{
+content: '😅';
+}
+h1:hover:before{
+    content: '🐉';
+    }
+.dd{
+    background: none;
+    border: solid 1px black;
+    font-size: 30px;
+    padding: 20px;
+    font-weight: 20px;
+    color: green;
+    position: relative;
+    margin-top: 10px;
+    box-shadow: 10px 20px 30px 1px red;
+}
+.dd1:before{
+content: '';
+background: aqua;
+position: absolute;
+top: 0;
+left: 0;
+height: 100%;
+width: 0;
+opacity: .7;
+transition: 1s all;
+}
+
+.dd1:hover:before{
+    width: 100%;
+   
+}
+
+.dd2:before{
+content: '';
+background: aqua;
+position: absolute;
+top: 0;
+right: 0;
+height: 100%;
+width: 0;
+opacity: .7;
+transition: 1s all;
+}
+
+.dd2:hover:before{
+    width: 100%;
+   
+}
+.dd3:before{
+    content: '';
+    background: aqua;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+    opacity: .7;
+    transition: 1s all;
+    }
+    
+    .dd3:hover:before{
+        height: 100%;
+       
+    }
+    
+    .dd4:before{
+    content: '';
+    background: aqua;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 0%;
+    width: 100%;
+    opacity: .7;
+    transition: 1s all;
+    }
+    
+    .dd4:hover:before{
+        height: 100%;
+       
+    }
+    .box4{
+        background-color: yellow;
+        height: 200px;
+        width: 200px;
+        transition: .3s all;
+        
+    }
+    .box4:hover{
+        transform: rotate(45deg);
+    }
+    .box5{
+        background-color: rgb(0, 183, 255);
+        height: 200px;
+        width: 200px;
+        transition: .3s all;
+        
+    }
+    .box5:hover{
+        /* transform: scale(2,3); */
+        /* transform: scaleX(4); */
+        transform: scaleY(5);
+    }
+    .box6{
+        background-color: rgb(0, 255, 98);
+        height: 200px;
+        width: 200px;
+        transition: .3s all;
+        
+    }
+    .box6:hover{
+        transform: skew(20deg,45deg);
+    }

@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.imf{
+    width: 80px;
+}
+.imr{
+    transition: .5s all;
+    width: 100%;
+}
+.imr:hover{
+    transform: scale(1.2);
+
+}
+bottom-img div{
+
+}
+sm-img{
+    
+}

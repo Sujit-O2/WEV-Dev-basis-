@@ -1,0 +1,23 @@
+.jagan{
+    
+    width: 50%;
+}
+label{
+    display: block;
+}
+input{
+    width: 100%;
+    border: rgb(12, 224, 224) 3px solid;
+    outline: none;
+    color: rgb(224, 125, 31);
+}
+textarea
+{
+    width: 100%;
+    border: rgb(12, 178, 207) 3px solid;
+    outline: none;
+    color: rgb(224, 125, 31);
+}
+form{
+    color: rgb(19, 148, 105);
+}

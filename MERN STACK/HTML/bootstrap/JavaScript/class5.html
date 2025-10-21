@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Sprade operator</h2>
+    <script>
+      const arr1=[1,2,3,4];
+      const arr2=[4,5,6,7,8];
+      
+      let summer=[...arr1,...arr2]
+      for(let i=0;i<summer.length;i++){
+        if(summer[i]==summer[i+1]){
+            summer.splice(i,1);
+        }
+      }
+      console.log(summer);
+      var s=new Set(summer);
+      summer=[...s];
+      
+      console.log(summer);
+  </script>
+</body>
+</html>

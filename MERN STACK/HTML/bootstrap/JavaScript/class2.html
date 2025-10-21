@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript Function</h2>
+
+    <div id="output1"></div>
+
+    <div id="output2"></div>
+
+    <script>
+        function sum(){
+            return 6 + 6;
+        } 
+        document.querySelector("#output1").innerHTML = sum ();
+
+        function sum2(a,b){
+            return a+b;
+
+        }
+
+        document.querySelector("#output2").innerHTML = sum2(500,800);
+
+    </script>
+
+<h1>Form data get</h1>
+
+<form onsubmit="getdata(event)"> 
+
+    <input type="number" name="" id="number1">
+    <input type="number" name="" id="number2">
+
+    <button>Sum</button>
+
+
+</form>
+<form action="">
+    <h2 id="result"></h2>
+    <script>
+        function getdata(e){
+            e.preventDefault();
+            console.log(e);
+            let number1 =parseInt (document.querySelector("#number1").value);
+            let number2 =parseInt (document.querySelector("#number2").value);
+
+           let result = number1 + number2;
+
+           document.querySelector("#result").innerHTML = result;
+
+        }
+
+        
+       
+
+    </script>
+</form>
+
+
+</body>
+</html>
